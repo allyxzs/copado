@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="580" viewBox="0 0 1200 580" role="img" aria-label="Prévia ilustrativa: rodadas de ida e volta e backup JSON">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#201a32"/><stop offset="1" stop-color="#4a315f"/></linearGradient><linearGradient id="accent" x2="1"><stop stop-color="#aa8df1"/><stop offset="1" stop-color="#ebb9d4"/></linearGradient></defs>
+<rect width="1200" height="580" rx="28" fill="url(#bg)"/><circle cx="1030" cy="75" r="190" fill="#8b68ae" opacity=".12"/>
+<text x="58" y="72" fill="#b79be5" font-family="Arial,sans-serif" font-size="19" font-weight="bold" letter-spacing="3">COPADO 0.2  /  NOVA TEMPORADA</text>
+<text x="58" y="132" fill="#fff" font-family="Georgia,serif" font-size="42">Mais jogos. Mais histórias.</text>
+<rect x="55" y="169" width="695" height="342" rx="19" fill="#f8f6fb"/><text x="85" y="214" fill="#3a2b50" font-family="Arial,sans-serif" font-size="22" font-weight="bold">Liga Aurora · ida e volta</text>
+<text x="88" y="254" fill="#8a769a" font-family="Arial,sans-serif" font-size="15">PRIMEIRO TURNO</text><text x="465" y="254" fill="#8a769a" font-family="Arial,sans-serif" font-size="15">SEGUNDO TURNO</text>
+<rect x="82" y="273" width="302" height="76" rx="12" fill="#eee7f6"/><text x="105" y="320" fill="#382a4b" font-family="Arial,sans-serif" font-size="19">Aurora  <tspan font-weight="bold">2 × 1</tspan>  Estrela</text>
+<rect x="450" y="273" width="270" height="76" rx="12" fill="#f2e9f1"/><text x="473" y="320" fill="#382a4b" font-family="Arial,sans-serif" font-size="19">Estrela  <tspan font-weight="bold">0 × 0</tspan>  Aurora</text>
+<path d="M388 310h54m-11-10 11 10-11 10" fill="none" stroke="#a182c4" stroke-width="3"/>
+<rect x="82" y="371" width="638" height="109" rx="12" fill="#eae0f3"/><text x="105" y="408" fill="#80639e" font-family="Arial,sans-serif" font-size="14" font-weight="bold">CLASSIFICAÇÃO ATUALIZADA</text><text x="105" y="449" fill="#392b4d" font-family="Arial,sans-serif" font-size="19">1  Aurora FC                 4 pts           2 jogos</text>
+<rect x="775" y="169" width="372" height="342" rx="19" fill="#322641" stroke="#86669d"/>
+<text x="811" y="216" fill="#edc6e2" font-family="Arial,sans-serif" font-size="15" font-weight="bold" letter-spacing="2">SEUS DADOS, COM VOCÊ</text>
+<text x="811" y="289" fill="#fff" font-family="Arial,sans-serif" font-size="29" font-weight="bold">↓ Backup JSON</text><text x="811" y="331" fill="#d7c9e1" font-family="Arial,sans-serif" font-size="17">Torneios, equipes e resultados</text>
+<rect x="810" y="375" width="302" height="67" rx="12" fill="url(#accent)"/><text x="839" y="417" fill="#322641" font-family="Arial,sans-serif" font-size="21" font-weight="bold">↑ Importar torneios</text>
+<text x="58" y="554" fill="#c1a8d2" font-family="Arial,sans-serif" font-size="14">Ilustração com dados fictícios · a exportação é gerada pelo aplicativo</text>
+</svg>
